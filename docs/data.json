@@ -1,139 +1,243 @@
 {
-  "generatedAt": "2026-12-06T15:27:36.819Z",
+  "generatedAt": "2026-12-07T18:54:24.437Z",
   "articles": [
+    {
+      "title": "What’s the endgame for Manchester City and the Premier League?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/whats-the-endgame-for-manchester-city-and-the-premier-league?traffic_source=rss",
+      "description": "‘Sham’ deals and ‘unreliable witnesses’ - just some of the headlines found in the latest Manchester City legal saga.",
+      "date": "2026-12-07T18:33:04.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Accenture fires Americas CEO over undisclosed employee relationship",
+      "link": "https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship?traffic_source=rss",
+      "description": "Walsh becomes the latest CEO to be caught having an undisclosed personal relationship with an employee.",
+      "date": "2026-12-07T18:31:56.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "UN increases 2027 aid appeal citing Ebola and El Nino",
+      "link": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss",
+      "description": "The UN and its partners aim to reach 148 million people in 41 countries, 13 million more than this year’s target.",
+      "date": "2026-12-07T18:18:48.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Star pitcher found guilty in MLB ‘spot-fixing’ trial",
+      "link": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial?traffic_source=rss",
+      "description": "Cleveland Guardians reliever Emmanuel Clase convicted over rigging of bets on baseball pitches.",
+      "date": "2026-12-07T18:10:09.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Gadi Eisenkot’s poisoned chalice",
+      "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+      "description": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
+      "date": "2026-12-07T18:02:04.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss",
+      "description": "In an exclusive interview with Al Jazeera, Rwanda’s foreign minister says the US has sided with the DRC",
+      "date": "2026-12-07T17:50:13.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+      "link": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss",
+      "description": "Moscow hopes to make the broader European security framework part of US-brokered talks on the war in Ukraine.",
+      "date": "2026-12-07T17:03:30.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
+      "link": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss",
+      "description": "Announcement rattles investors, sending Tesla shares plunging 12% and SpaceX dropping nearly 4% after merger talks end.",
+      "date": "2026-12-07T17:02:49.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Pochettino blames Premier League over Yoro injury",
+      "link": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss",
+      "description": "French defender injured after shortened warm-up before Manchester United game against Coventry caused by fan protests.",
+      "date": "2026-12-07T16:34:03.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+      "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+      "description": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October.",
+      "date": "2026-12-07T16:22:49.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Qatari political analyst hits back at Doha Forum critics",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatari-political-analyst-hits-back-at-doha-forum-critics?traffic_source=rss",
+      "description": "Qatari political analyst Sheikha Alanoud Hamad Saud Al Thani has hit back at online critics of the Doha Forum.",
+      "date": "2026-12-07T16:19:02.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
+      "description": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
+      "date": "2026-12-07T16:12:57.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Did the US know that Pearl Harbor would be attacked? The real history that debunks the conspiracy",
+      "link": "https://www.historyextra.com/period/second-world-war/did-the-us-know-about-pearl-harbor-bombing/",
+      "description": "On 7 December 1941, the Japanese inflicted a devastating aerial attack on the US naval base at Pearl Harbor. The next day, the United States declared war on Japan. But did the American president, Franklin Delano Roosevelt, know about the intended target and secretly welcome the…",
+      "date": "2026-12-07T15:30:53.000Z",
+      "source": "BBC History Extra",
+      "category": "Storia"
+    },
+    {
+      "title": "Secrets of the pharaohs: 8 incredible discoveries from ancient Egypt",
+      "link": "https://www.historyextra.com/membership/historical-objects-ancient-egypt/",
+      "description": "For a century and a half, Britain’s Egypt Exploration Society has excavated and curated astonishing treasures from the age of the pharaohs. Here, Campbell Price picks out eight objects that have illuminated our understanding of this ancient civilisation",
+      "date": "2026-12-07T15:30:50.000Z",
+      "source": "BBC History Extra",
+      "category": "Storia"
+    },
+    {
+      "title": "England chosen to host UEFA Nations League finals",
+      "link": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss",
+      "description": "Manchester United and Everton to host matches, if England qualify for final four in 2027",
+      "date": "2026-12-07T15:30:29.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "India's forgotten WW2 heroes: meet the brave tribesmen who fought off the Japanese",
+      "link": "https://www.historyextra.com/membership/japanese-invasion-north-east-india/",
+      "description": "In 1944, British-led efforts to repel a Japanese invasion of north-east India were reinforced by unlikely allies. Annabel Venning reveals how Naga hill tribes, who once defied the colonising empire, joined forces with the British to defend their homes",
+      "date": "2026-12-07T15:30:05.000Z",
+      "source": "BBC History Extra",
+      "category": "Storia"
+    },
+    {
+      "title": "Pearl Harbor: 12 facts about the surprise attack on the US Pacific Fleet",
+      "link": "https://www.historyextra.com/period/second-world-war/pearl-harbor-facts-date-live-infamy-franklin-roosevelt-japan-surprise-attack-americans/",
+      "description": "How much do you know about Japan's deadly surprise attack on the US Pacific Fleet at Pearl Harbor? Here, Professor Evan Mawdsley shares 12 facts",
+      "date": "2026-12-07T15:30:00.000Z",
+      "source": "BBC History Extra",
+      "category": "Storia"
+    },
+    {
+      "title": "English football regulator opens suitability probe into Man City officials",
+      "link": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss",
+      "description": "IFR to investigate people named in independent commission&#039;s verdict ⁠finding City guilty ⁠of financial rule breaches.",
+      "date": "2026-12-07T15:19:54.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Full verdict on Man City financial rule breaches: All you need to know",
+      "link": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss",
+      "description": "Independent commission releases 958-page full report into Manchester City&#039;s breaches of Premier League rules.",
+      "date": "2026-12-07T15:17:09.000Z",
+      "source": "Al Jazeera (World)",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "Lost in ratification: How to build support for EU enlargement in France",
+      "link": "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/",
+      "description": "French leaders have spent the years since Russia’s invasion of Ukraine advocating for EU enlargement in Brussels, while leaving their own voters out of the conversation. Unless they build support at home, public scepticism—and the possibility of a far-right president—could sink…",
+      "date": "2026-12-07T14:02:50.000Z",
+      "source": "European Council on Foreign Relations",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs",
+      "link": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
+      "description": "Centuries before social media popularized doomscrolling, Thomas Lupton's \"A Thousand Notable Things\" captivated readers with its short, easily digestible nuggets of wisdom",
+      "date": "2026-12-07T12:15:00.000Z",
+      "source": "Smithsonian Magazine (Storia)",
+      "category": "Storia"
+    },
+    {
+      "title": "Why did the attack on Pearl Harbor take the United States by surprise?",
+      "link": "https://www.historyextra.com/period/second-world-war/pearl-harbor-advance-knowledge-conspiracy-theory-debunked-did-america-predict-attack-date-day/",
+      "description": "Why didn’t Washington see the deadly strike on Pearl Harbor coming? The attack, which took place on 7 December 1941, remained veiled in secrecy due to US hubris and inch-perfect Japanese planning, writes historian Robert Lyman",
+      "date": "2026-12-07T11:15:51.000Z",
+      "source": "BBC History Extra",
+      "category": "Storia"
+    },
+    {
+      "title": "How the humble bookshop changed the world",
+      "link": "https://www.historyextra.com/membership/how-the-humble-bookshop-changed-the-world/",
+      "description": "Andrew Pettegree traces the story of how books have been bought and sold across the centuries – from Roman market stalls to high-street bookstores",
+      "date": "2026-12-07T09:52:22.000Z",
+      "source": "BBC History Extra",
+      "category": "Storia"
+    },
+    {
+      "title": "The Paranoid Style in Chinese Politics",
+      "link": "https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics",
+      "description": "Why Xi Jinping purges.",
+      "date": "2026-12-07T09:00:00.000Z",
+      "source": "Foreign Affairs",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "The Myth of the New Nuclear Age",
+      "link": "https://www.foreignaffairs.com/united-states/myth-new-nuclear-age",
+      "description": "Novel technologies comes with familiar risks.",
+      "date": "2026-12-07T09:00:00.000Z",
+      "source": "Foreign Affairs",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "‘In the Scholar’s Workshop’ by Ann Blair review",
+      "link": "https://www.historytoday.com/archive/review/scholars-workshop-ann-blair-review",
+      "description": "‘In the Scholar’s Workshop’ by Ann Blair review James Hoare Mon, 12/07/2026 - 08:57 In the Scholar’s Workshop: Hidden Histories of Collaboration and Authorship by Ann Blair explores the changing politics of attribution and accountability.",
+      "date": "2026-12-07T08:57:40.000Z",
+      "source": "History Today",
+      "category": "Storia"
+    },
+    {
+      "title": "History puzzles advent calendar: 7 December",
+      "link": "https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-7-december/",
+      "description": "It's day seven of our advent calendar of history puzzles…",
+      "date": "2026-12-07T08:47:17.000Z",
+      "source": "BBC History Extra",
+      "category": "Storia"
+    },
+    {
+      "title": "Daily Quiz: 7 December",
+      "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
+      "description": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time",
+      "date": "2026-12-07T07:00:07.000Z",
+      "source": "BBC History Extra",
+      "category": "Storia"
+    },
+    {
+      "title": "The Eisenkot Doctrine",
+      "link": "https://www.foreignaffairs.com/israel/eisenkot-doctrine",
+      "description": "How Israel’s national security strategy will change.",
+      "date": "2026-12-06T20:30:00.000Z",
+      "source": "Foreign Affairs",
+      "category": "Geopolitica"
+    },
     {
       "title": "Buckets of sweat and washing with urine: 11 strange uses for bodily fluids through history",
       "link": "https://www.historyextra.com/membership/buckets-of-sweat-and-washing-with-urine-11-strange-uses-for-bodily-fluids-through-history/",
       "description": "From tears and earwax to urine and semen, history is full of ingenious, intimate and sometimes revolting ways people put the body’s fluids to use. Ruben Verwaal provides the gory details",
       "date": "2026-12-06T15:00:01.000Z",
-      "source": "BBC History Extra",
-      "category": "Storia"
-    },
-    {
-      "title": "Mugabe’s Secret Genocide | True Crime Reports",
-      "link": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
-      "description": "Robert Mugabe&#039;s government denied it for years - thousands were killed in Matabeleland. What happened during Gukurahundi?",
-      "date": "2026-12-06T14:53:49.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
-      "description": "Fighting has erupted in Somalia’s Baidoa, leaving at least eight people wounded as rival forces clash for its control.",
-      "date": "2026-12-06T14:35:05.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Which teams have qualified for the FIFA Women’s World Cup 2027?",
-      "link": "https://www.aljazeera.com/sports/2026/12/6/which-teams-have-qualified-for-the-fifa-womens-world-cup-2027?traffic_source=rss",
-      "description": "Full list of the 29 qualified teams, shock eliminations and final phase of playoffs for the 2027 World Cup in Brazil.",
-      "date": "2026-12-06T14:22:41.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "UK protesters demand more AI oversight",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
-      "description": "Protesters in London have voiced concerns over how AI may be erasing jobs and eroding quality of life.",
-      "date": "2026-12-06T14:12:52.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Former envoy to Yemen says US should be more involved",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
-      "description": "Former US envoy to Yemen says the US should ‘play a more vigorous role’ in resolving the crisis.",
-      "date": "2026-12-06T14:03:59.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Le Pen to meet Meloni: Can Europe’s far right unite?",
-      "link": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
-      "description": "The French politician’s visit to Rome comes ahead of crucial elections in France and Italy next year.",
-      "date": "2026-12-06T13:56:54.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-      "link": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
-      "description": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
-      "date": "2026-12-06T13:40:49.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Tottenham Hotspur vs Arsenal – Premier League",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss",
-      "description": "Follow updates from the north London derby, including the build-up, analysis and live text commentary of the game.",
-      "date": "2026-12-06T13:30:00.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
-      "link": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
-      "description": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
-      "date": "2026-12-06T13:08:52.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
-      "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
-      "description": "Nafez Sabih&#039;s assassination exposes how Israel uses Gaza &#039;truce&#039; to hunt Hamas leaders and sway domestic politics.",
-      "date": "2026-12-06T13:05:38.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Greek PM: ‘Trump was right’ to tell Europe to pay for own security",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/greek-pm-trump-was-right-to-tell-europe-to-pay-for-own-security?traffic_source=rss",
-      "description": "Greek Prime Minister Mitsotakis said ‘Trump was right’ to push Europeans to take responsibility for their own security.",
-      "date": "2026-12-06T13:05:09.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Australia remembers Bondi shooting victims, almost one year on",
-      "link": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
-      "description": "Nearly a year after attackers killed 15 people, Australia&#039;s spy agency warns of risk of &#039;copycat&#039; attacks.",
-      "date": "2026-12-06T13:02:54.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
-      "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
-      "description": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
-      "date": "2026-12-06T12:49:19.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-      "link": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
-      "description": "Attacks near Oman&#039;s Khasab have surged since October, with Iranian craft reportedly hiding among smugglers&#039; speedboats.",
-      "date": "2026-12-06T12:19:57.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-      "description": "New Yorkers demand justice after Chinese chef dies from subway attack",
-      "date": "2026-12-06T11:50:04.000Z",
-      "source": "Al Jazeera (World)",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Daily Quiz: 6 December",
-      "link": "https://www.historyextra.com/membership/daily-history-trivia-quiz/",
-      "description": "Test your history knowledge with our daily quiz – updated each morning at 7am UK time",
-      "date": "2026-12-06T07:00:07.000Z",
       "source": "BBC History Extra",
       "category": "Storia"
     },
@@ -146,14 +250,6 @@
       "category": "Storia"
     },
     {
-      "title": "History puzzles advent calendar: 5 December",
-      "link": "https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-5-december/",
-      "description": "It's day five of our advent calendar of history puzzles…",
-      "date": "2026-12-05T09:00:20.000Z",
-      "source": "BBC History Extra",
-      "category": "Storia"
-    },
-    {
       "title": "Alternative Histories: Sherwood, 1195",
       "link": "https://www.historytoday.com/archive/cartoon/alternative-histories-sherwood-1195",
       "description": "Alternative Histories: Sherwood, 1195 James Hoare Fri, 12/04/2026 - 16:25",
@@ -162,20 +258,12 @@
       "category": "Storia"
     },
     {
-      "title": "Meet medieval England’s worst enemy – and no, it isn’t William the Conqueror",
-      "link": "https://www.historyextra.com/membership/meet-medieval-englands-worst-enemy-and-no-it-isnt-william-the-conqueror/",
-      "description": "Aggressive land-grabs, devious familial manipulation, pitched battle: one medieval French king used every weapon in his arsenal to taunt and torment England’s Plantagenet monarchs. Catherine Hanley introduces Philip II ‘Augustus’",
-      "date": "2026-12-04T15:00:14.000Z",
-      "source": "BBC History Extra",
-      "category": "Storia"
-    },
-    {
-      "title": "Britain's lost medieval beasts",
-      "link": "https://www.historyextra.com/membership/britains-lost-medieval-beasts/",
-      "description": "What can beavers, wolves, great auks and whales reveal about the Britain that came before us? Lee Raye explores the myths, memories and real histories of the species we have lost",
-      "date": "2026-12-04T11:41:30.000Z",
-      "source": "BBC History Extra",
-      "category": "Storia"
+      "title": "The bear&#8217;s new claws: Russia’s military after Ukraine",
+      "link": "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine/",
+      "description": "The war in Ukraine has degraded Russia's army but also forced it to adapt. A mass drone army is emerging, and Europe is not ready for it. Europeans must change how their own forces fight",
+      "date": "2026-12-04T15:01:31.000Z",
+      "source": "European Council on Foreign Relations",
+      "category": "Geopolitica"
     },
     {
       "title": "It’s Time to Recognize Palestine",
@@ -194,44 +282,12 @@
       "category": "Geopolitica"
     },
     {
-      "title": "History crossword: 27 November",
-      "link": "https://www.historyextra.com/membership/history-crossword-27-november/",
-      "description": "",
-      "date": "2026-12-04T08:31:32.000Z",
-      "source": "BBC History Extra",
-      "category": "Storia"
-    },
-    {
-      "title": "Can you solve our history crossword of the week?",
-      "link": "https://www.historyextra.com/period/general-history/crossword/",
-      "description": "",
-      "date": "2026-12-04T08:30:20.000Z",
-      "source": "BBC History Extra",
-      "category": "Storia"
-    },
-    {
-      "title": "The History Round: our weekly trivia challenge",
-      "link": "https://www.historyextra.com/period/general-history/weekly-history-quiz/",
-      "description": "Have you been paying attention? Test your knowledge of the stories we’ve published over the past seven days with our weekly quiz, updated every Friday.",
-      "date": "2026-12-04T08:30:14.000Z",
-      "source": "BBC History Extra",
-      "category": "Storia"
-    },
-    {
       "title": "The new right&#8217;s vision for Europe",
       "link": "https://ecfr.eu/podcasts/episode/the-future-of-the-eu/",
       "description": "Mark Leonard and Jeremy Cliffe are launching ELECTIONS 2027, a special ECFR podcast series taking an in-depth look at the significant elections taking place across Europe in the coming months. In this episode, they welcome Balázs Orbán to discuss the future of the EU",
       "date": "2026-12-04T06:30:00.000Z",
       "source": "European Council on Foreign Relations",
       "category": "Geopolitica"
-    },
-    {
-      "title": "The Crusades: Battle for the Holy Land",
-      "link": "https://www.historyextra.com/period/medieval/the-crusades-battle-for-the-holy-land/",
-      "description": "In this four-part podcast series exclusive to HistoryExtra members, Jonathan Phillips investigates what inspired generations to take up the cross – and what happened once they achieved their aims",
-      "date": "2026-12-03T15:28:52.000Z",
-      "source": "BBC History Extra",
-      "category": "Storia"
     },
     {
       "title": "Two years on: How Europeans can help Syria’s transition hold",
@@ -298,14 +354,6 @@
       "category": "Storia"
     },
     {
-      "title": "After American Primacy",
-      "link": "https://www.foreignaffairs.com/united-states/after-american-primacy",
-      "description": "For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian pres…",
-      "date": "2026-12-02T09:00:00.000Z",
-      "source": "Foreign Affairs",
-      "category": "Geopolitica"
-    },
-    {
       "title": "How the Cartels Are Infiltrating Africa",
       "link": "https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa",
       "description": "The transcontinental reach of Latin America’s drug traffickers.",
@@ -317,6 +365,14 @@
       "title": "Europe’s Path to Peace With Russia",
       "link": "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro",
       "description": "A new security architecture for after the Ukraine war.",
+      "date": "2026-12-02T09:00:00.000Z",
+      "source": "Foreign Affairs",
+      "category": "Geopolitica"
+    },
+    {
+      "title": "After American Primacy",
+      "link": "https://www.foreignaffairs.com/united-states/after-american-primacy",
+      "description": "For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian pres…",
       "date": "2026-12-02T09:00:00.000Z",
       "source": "Foreign Affairs",
       "category": "Geopolitica"
@@ -482,14 +538,6 @@
       "category": "Geopolitica"
     },
     {
-      "title": "How Europe Comes Apart",
-      "link": "https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman",
-      "description": "The European Union is entering a period of political instability that could threaten its future—not through its formal dissolution, but through the gradual erosion of its capacity to act. In recent months, Europe has been engulfed in protests driven by a common crisis of afforda…",
-      "date": "2026-11-26T09:00:00.000Z",
-      "source": "Foreign Affairs",
-      "category": "Geopolitica"
-    },
-    {
       "title": "What Characterised Romanov Russia?",
       "link": "https://www.historytoday.com/archive/head-head/what-characterised-romanov-russia",
       "description": "What Characterised Romanov Russia? James Hoare Thu, 11/26/2026 - 08:03 The House of Romanov ruled Russia from 1613 until 1917. How should we think about its three centuries of imperial history?",
@@ -511,38 +559,6 @@
       "description": "Exhaustion is just one of the culprits",
       "date": "2026-11-25T09:09:11.000Z",
       "source": "The Economist",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "The Global Antiauthoritarian Wave Is an Illusion",
-      "link": "https://www.foreignaffairs.com/united-states/democracy-global-anti-authoritarian-wave-illusion",
-      "description": "Democracy can’t be saved at the ballot box.",
-      "date": "2026-11-25T09:00:00.000Z",
-      "source": "Foreign Affairs",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "China Is Preparing for the End of Détente",
-      "link": "https://www.foreignaffairs.com/china/china-preparing-end-detente-trump-yun-sun",
-      "description": "After Trump, a hawkish backlash awaits.",
-      "date": "2026-11-25T09:00:00.000Z",
-      "source": "Foreign Affairs",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "After Putin’s photo op, Europe must rejoin great-power diplomacy",
-      "link": "https://ecfr.eu/article/after-putins-photo-op-europe-must-rejoin-great-power-diplomacy/",
-      "description": "The Shenzhen summit gave Putin recognition as an equal in a US-China-Russia format. But Europe should not mistake a vague declaration for a breakthrough, and it should insist on a seat at the diplomatic table",
-      "date": "2026-11-25T08:13:59.000Z",
-      "source": "European Council on Foreign Relations",
-      "category": "Geopolitica"
-    },
-    {
-      "title": "Cleaner together: Why energy cooperation is vital for a fossil-free Europe",
-      "link": "https://ecfr.eu/publication/cleaner-together-why-energy-cooperation-is-vital-for-a-fossil-free-europe/",
-      "description": "Europe remains dependent on fossil fuels and has no clear phase-out goal. The EU’s six biggest states should unite through regional forums to lead Europe’s energy transition",
-      "date": "2026-11-24T23:01:00.000Z",
-      "source": "European Council on Foreign Relations",
       "category": "Geopolitica"
     },
     {
@@ -599,14 +615,6 @@
       "description": "Co-created by Michael Schur, the show is based on Kate Myers' 2023 novel, \"Excavations.\" All ten episodes will be available to stream on November 23",
       "date": "2026-11-20T12:45:00.000Z",
       "source": "Smithsonian Magazine (Storia)",
-      "category": "Storia"
-    },
-    {
-      "title": "The Libels of James VI and I",
-      "link": "https://www.historytoday.com/archive/feature/libels-james-vi-and-i",
-      "description": "The Libels of James VI and I James Hoare Fri, 11/20/2026 - 09:10 James VI and I’s detractors skirted censorship laws and disguised their critiques by invoking the ghosts of scandals past.",
-      "date": "2026-11-20T09:10:09.000Z",
-      "source": "History Today",
       "category": "Storia"
     },
     {
